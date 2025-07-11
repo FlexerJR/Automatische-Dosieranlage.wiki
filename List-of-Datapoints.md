@@ -1,4 +1,9 @@
-Welcome to the Automatische-Dosieranlage wiki!
+Welcome to the Automatische-Dosieranlage wiki! <br>
+
+
+![1a05a62c20787f3ede8a0c5e04416dbe](https://github.com/user-attachments/assets/8bb44ea1-03fd-4e27-a170-6c3269f5f9dd)
+
+
 
 Here comes a list of all datapoint (now) with explanation (later).
 
